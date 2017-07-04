@@ -1,5 +1,7 @@
 1. _[Installing](#installing)_
 2. _[Adding web service data source](#adding-web-service-data-source)_
+3. _[Configuring](#configuring)_
+4. _[Troubleshooting](#troubleshooting)_
 
 # Installing
 
@@ -17,3 +19,6 @@ To add a new data source from a web service, you need to configure two parameter
 It is possible to directly type the right identifiers but the plugin simplifies this operation with auto-completion. This works by either typing the name or the description of an identifier.  
 _Note that auto-completion of dataflow identifiers triggers a web request and may take some time to fulfil._
 
+# Configuring
+
+# Troubleshooting
