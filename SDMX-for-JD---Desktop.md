@@ -1,13 +1,19 @@
 1. _[Installing](#installing)_
-2. _[Adding an SDMX data source](#adding-an-sdmx-data-source)_
+2. _[Adding web service data source](#adding-web-service-data-source)_
 
 # Installing
 
 This plugin requires [JDemetra+ 2.2.0 or later](https://github.com/jdemetra/jdemetra-app/releases).  
 
-To install, download the [latest version](https://github.com/nbbrd/jdemetra-dotstat/releases/latest), 
+To install, download the [latest version of the plugin](https://github.com/nbbrd/jdemetra-dotstat/releases/latest), 
 launch JDemetra+, go to `Tools>Plugins>Downloaded>Add Plugins...` and complete the wizard.
 
-# Adding an SDMX data source
+# Adding web service data source
 
-_TODO_
+To add a new data source from a web service, you need to configure two parameters:
+1. `Provider`: the identifier of the service that provides data.
+2. `Dataflow`: the identifier of a specific dataflow.
+
+It is possible to directly type the right identifiers but the plugin simplifies this operation with auto-completion. This works by either typing the name or the description of an identifier.  
+_Note that auto-completion of dataflow identifiers triggers a web request and may take some time to fulfil._
+
