@@ -16,6 +16,8 @@ To add a new data source from a web service, you need to configure two parameter
 1. `Provider`: the identifier of the service that provides data.
 2. `Dataflow`: the identifier of a specific dataflow.
 
+![Adding web service](./assets/open_web_service.gif)
+
 It is possible to directly type the right identifiers but the plugin simplifies this operation with auto-completion. This works by either typing the name or the description of an identifier.  
 _Note that auto-completion of dataflow identifiers triggers a web request and may take some time to fulfil._
 
