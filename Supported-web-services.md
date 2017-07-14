@@ -1,4 +1,4 @@
-This plugin is bundled with pre-configured web services:
+This plugin is bundled with the following pre-configured web services:
 
 | Name | Description |
 | --- | --- |
