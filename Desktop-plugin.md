@@ -12,7 +12,7 @@ launch JDemetra+, go to `Tools>Plugins>Downloaded>Add Plugins...` and complete t
 
 # Adding web service data source
 
-To add a new data source from a web service, you need to configure two parameters:
+To add a new data source from a [web service](./Supported-web-services), you need to configure two parameters:
 1. `Provider`: the identifier of the service that provides data.
 2. `Dataflow`: the identifier of a specific dataflow.
 
