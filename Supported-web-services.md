@@ -4,6 +4,7 @@ This plugin is bundled with the following pre-configured web services:
 | --- | --- |
 | `ABS` | Australian Bureau of Statistics |
 | `ECB` | European Central Bank |
+| `SE` | Statistics Estonia |
 | `EUROSTAT` | Eurostat |
 | `ILO` | International Labour Office |
 | `IMF` | International Monetary Fund |
