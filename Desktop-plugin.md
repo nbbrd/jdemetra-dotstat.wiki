@@ -1,7 +1,9 @@
 1. _[Installing](#installing)_
 2. _[Adding web service data source](#adding-web-service-data-source)_
-3. _[Configuring](#configuring)_
-4. _[Troubleshooting](#troubleshooting)_
+3. _[Adding file data source](#adding-file-data-source)_
+4. _[Browsing data source](#browsing-data-source)_
+5. _[Configuring](#configuring)_
+6. _[Troubleshooting](#troubleshooting)_
 
 # Installing
 
@@ -20,6 +22,12 @@ To add a new data source from a [web service](./Supported-web-services), you nee
 
 It is possible to directly type the right identifiers but the plugin simplifies this operation with auto-completion. This works by either typing the name or the description of an identifier.  
 _Note that auto-completion of dataflow identifiers triggers a web request and may take some time to fulfill._
+
+# Adding file data source
+
+# Browsing data source
+
+![Browsing web service](./assets/browse_web_service.gif)
 
 # Configuring
 
