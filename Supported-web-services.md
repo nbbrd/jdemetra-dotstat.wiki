@@ -1,3 +1,5 @@
+[SDMX RESTful web services](https://github.com/sdmx-twg/sdmx-rest/wiki) offer programmatic access to the statistical data and metadata disseminated in an SDMX-compliant source.
+
 This plugin is bundled with the following pre-configured web services:
 
 | Name | Description |
