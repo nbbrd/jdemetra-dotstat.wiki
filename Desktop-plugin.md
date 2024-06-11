@@ -14,7 +14,7 @@ launch JDemetra+, go to `Tools>Plugins>Downloaded>Add Plugins...` and complete t
 
 # Adding web service data source
 
-To add a new data source from a [web service](https://github.com/nbbrd/sdmx-dl/wiki/supported-web-services), right-click on the `SDMX Web Service` provider and select `Open`. This creates a dialog where you can to configure the following parameters:
+To add a new data source from a [web service](./supported-web-services), right-click on the `SDMX Web Service` provider and select `Open`. This creates a dialog where you can to configure the following parameters:
 1. `Provider`: the identifier of the service that provides data (e.g. `ECB` for the European Central Bank).
 2. `Dataflow`: the identifier of a specific dataflow (e.g. `EXR` for Exchange Rates).
 
@@ -25,7 +25,7 @@ _Note that auto-completion of dataflow identifiers triggers a web request and ma
 
 # Adding file data source
 
-To add a new data source from a [file](https://github.com/nbbrd/sdmx-dl/wiki/supported-file-formats), right-click on the `SDMX Files` provider and select `Open`. This creates a dialog where you can to configure the following parameters:
+To add a new data source from a [file](./supported-file-formats), right-click on the `SDMX Files` provider and select `Open`. This creates a dialog where you can to configure the following parameters:
 1. `Data file`: the path to the SDMX data file.
 2. [optional] `Structure file`: the path to the SDMX structure file.
 
