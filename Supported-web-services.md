@@ -1,1 +1,1 @@
-List available at https://nbbrd.github.io/sdmx-dl/docs/v3.0.0-beta.7/sources/
+List available at https://nbbrd.github.io/sdmx-dl/docs/v3.0.0-beta.12/sources/
